@@ -1,5 +1,3 @@
-## Hey This is Po 🌊
-
 ```yaml
 apiVersion: v28
 kind: Human
